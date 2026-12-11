@@ -1,3 +1,5 @@
+![banner](lumi-banner.gif)
+
 # Hi, I'm Paul 👋
 
 I'm learning to build AI tools and Claude skills on GitHub.
